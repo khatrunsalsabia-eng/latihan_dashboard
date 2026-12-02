@@ -75,6 +75,16 @@ with col2:
     fig2.update_traces(marker_color="#4389cc", texttemplate="%{text:.1f}", textposition="outside", cliponaxis=False)
     fig2.update_layout(height=350, xaxis_title=None, yaxis_title=None, margin=dict(l=10, r=15, t=30, b=15), yaxis_rangemode="tozero")
     st.plotly_chart(fig2, width="stretch")
+
+# Membuat Tabel
+st.subheader("Detail Penjualan")
+
+detail = df[["Bulan", "Nama Produk", "Nama_Cabang", "Jumlah Terjual", "Total Penjualan"]].copy()
+detail["Bulan"] = detail["Bulan"].str.split("-").str[-1]
+detail.columns = ["Bulan", "Produk", "Cabang", "Unit", "Penjualan (Rp)"]
+detail["Penjualan (Rp)"] = detail["Penjualan (Rp)"].map(format_angka)
+
+st.dataframe(detail, hide_index=True, width="stretch")
     
 
 
