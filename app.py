@@ -5,7 +5,7 @@ import plotly.express as px
 from pathlib import Path
 
 #Pengaturan Halaman
-st.set_page_config(page_tittle="Dashboard Penjualan",layout="wide")
+st.set_page_config(page_title="Dashboard Penjualan",layout="wide")
 st.title("Dashboard Penjualan")
 st.caption("Sales Performance Analysis | Januari-Juni 2026")
 
