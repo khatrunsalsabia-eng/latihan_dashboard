@@ -52,7 +52,7 @@ bulanan["Penjualan (Juta)"] = (bulanan["Total Penjualan"] / 1000000)
 
 #Agregasuu Penjualan per Produk
 per_produk = df.groupby("Nama Produk", as_index=False)["Total Penjualann"].sum()
-per_produk["Penjualan (Juta)"] = (per_produk["Total Penjualan] / 1000000)
+per_produk["Penjualan (Juta)"] = per_produk["Total Penjualan"] / 1000000
 
 # Membuat Grafik
 col1, col2 = st.columns(2)
