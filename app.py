@@ -35,7 +35,7 @@ if pilih_kategori != "Semua":df = df[df["Kategori"] == pilih_kategori]
 
 #Fungsi format angka Indonesia
 def format_angka(angka):
-  return f"{angka:,.0f}.replace(",", ".")
+  return f"{angka:,.0f}".replace(",", ".")
 
 #membuat KPI
 total_pejualan = df["Total Penjualan"].sum()
